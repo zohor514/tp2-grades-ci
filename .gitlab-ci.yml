@@ -1,0 +1,9 @@
+stages:
+  - test
+
+test_windows_runner:
+  stage: test
+  tags:
+    - windows
+  script:
+    - echo "Le runner Windows fonctionne parfaitement !"
