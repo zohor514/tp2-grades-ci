@@ -1,9 +1,16 @@
 stages:
   - test
+  - deploy
 
-test_windows_runner:
+unit_test:
   stage: test
-  tags:
-    - windows
   script:
-    - echo "Le runner Windows fonctionne parfaitement !"
+    - python --version
+    - python -m unittest discover -s tests -p "test_*.py" -v
+
+deploy_job:
+  stage: deploy
+  script:
+    - echo "Deploying tp2-grades-ci..."
+  only:
+    - main
