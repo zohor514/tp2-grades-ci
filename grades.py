@@ -23,7 +23,7 @@ def mention(avg):
         return "Insuffisant"
     if avg < 14:
         return "Moyen"
-    return "Très bien"
+    return "Bien"
 
 def max_grade(values):
     """Retourne la plus grande note ou None."""
